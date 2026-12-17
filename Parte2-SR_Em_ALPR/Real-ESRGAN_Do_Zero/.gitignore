@@ -1,0 +1,37 @@
+# ==============================================================================
+# DADOS SENSÍVEIS (PLACAS VEICULARES) - NUNCA VERSIONAR NO GIT
+# ==============================================================================
+data/
+test_images/
+saved/
+backup/
+comparacao_degradacao.png
+
+# Bloqueio extra de segurança para qualquer imagem solta na pasta ou subpastas
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.tif
+*.tiff
+
+# ==============================================================================
+# PESOS DE MODELOS TREINADOS (ARQUIVOS GRANDES)
+# ==============================================================================
+*.pth
+*.pt
+*.tar
+*.ckpt
+
+# ==============================================================================
+# AMBIENTE VIRTUAL, CACHE PYTHON, LOGS E IDES
+# ==============================================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+logs/
